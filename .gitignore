@@ -1,0 +1,64 @@
+node_modules/
+
+# Build output
+dist/
+build/
+*.tsbuildinfo
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+.env.development
+.env.test
+.env.production
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Lockfiles (optional: keep only pnpm-lock.yaml for pnpm projects)
+# package-lock.json
+# yarn.lock
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# IDE & editors
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+*.swp
+*.swo
+*~
+
+# Test & coverage
+coverage/
+.nyc_output/
+*.lcov
+
+# Debug
+.debug/
+
+# Temporary
+tmp/
+temp/
+*.tmp
+*.temp
+.cache/
+
+# Optional: generated projects (if CLI creates sibling dirs you don't want tracked)
+# my-app/
+# generated-*/
